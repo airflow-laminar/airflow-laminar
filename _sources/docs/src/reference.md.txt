@@ -28,7 +28,7 @@ The `airflow_laminar` module exposes `__version__`. Import tasks and models from
 
 | Dependency            | Bound            |
 | --------------------- | ---------------- |
-| `airflow-balancer`    | `>=0.7.13,<0.8`  |
+| `airflow-balancer`    | `>=0.7.13,<0.9`  |
 | `airflow-common`      | `>=0.7.10,<0.8`  |
 | `airflow-config`      | `>=1.13.0,<1.14` |
 | `airflow-cron`        | `>=0.1.2,<0.2`   |
