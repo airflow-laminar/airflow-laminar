@@ -32,7 +32,7 @@ The `airflow_laminar` module exposes `__version__`. Import tasks and models from
 | `airflow-common`      | `>=0.7.10,<0.8`  |
 | `airflow-config`      | `>=1.13.0,<1.14` |
 | `airflow-cron`        | `>=0.1.2,<0.2`   |
-| `airflow-ha`          | `>=1.6.7,<1.7`   |
+| `airflow-ha`          | `>=1.6.7,<1.8`   |
 | `airflow-nomad`       | `>=0.2.1,<0.3`   |
 | `airflow-priority`    | `>=1.6.3,<1.8`   |
 | `airflow-pydantic`    | `>=1.7.1,<1.9`   |
